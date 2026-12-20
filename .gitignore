@@ -1,0 +1,15 @@
+# gcode aught to be thought of as a compiled executable, 
+# because that is exactly what it is. 
+*.gcode
+
+# high resoltion scan.
+# git is not for large binaries like this, so it is ommited. 
+# the produced and repaired (somewhat repaired) mesh is 
+# loacted PROJECT_ROOT/data/
+armrest/*
+
+
+# Actually, nevermind the last comment, github wont even accept the reduced
+# scan. They are so fucking gay. 
+data/*
+
